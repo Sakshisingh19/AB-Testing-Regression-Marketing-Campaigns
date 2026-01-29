@@ -1,12 +1,12 @@
-📊 Project Overview: A/B Testing for Marketing Campaign Efficiency
+# 📊 Project Overview: A/B Testing for Marketing Campaign Efficiency
 
-📝 Background
+## 📝 Background
 As part of a marketing agency's strategic team, our primary goal is to maximize the return on investment (ROI) for our clients' advertising campaigns. This project seeks to identify the more effective advertising platform between Facebook and Google AdWords in terms of clicks, conversions, and overall cost-effectiveness. Understanding which platform offers better performance allows us to strategically allocate resources and optimize advertising strategies to enhance client outcomes.
 
-🎯 Objective
+## 🎯 Objective
 To determine which advertising platform, Facebook or AdWords, results in higher conversions, better click-through rates, and greater cost-efficiency.
 
-📊 Data Description
+## 📊 Data Description
 
 The analysis is based on data collected throughout the year 2019, encompassing daily performance metrics from both Facebook and Google AdWords campaigns. The dataset includes key features for each day:
 
@@ -28,7 +28,7 @@ The analysis is based on data collected throughout the year 2019, encompassing d
 
 In total, the dataset consists of 365 entries, each representing a day's performance metrics for the campaigns.
 
-🔍 Methodology
+## 🔍 Methodology
 
 Data Cleaning: Standardized data formatting and handled missing values to ensure data quality.
 
@@ -42,13 +42,13 @@ Performed correlation analysis to investigate the relationship between clicks an
 
 Utilized cointegration tests to explore the long-term relationship between advertising spend and conversions.
 
-Predictive Modeling:
+## Predictive Modeling:
 
 Applied linear regression to predict conversions based on ad clicks.
 
 Evaluated model performance using R² and Mean Squared Error (MSE).
 
-📈 Key Findings
+## 📈 Key Findings
 
 Platform Efficiency: Facebook showed significantly higher efficiency in converting clicks into actions, as indicated by both higher conversion rates and lower CPC.
 
@@ -56,7 +56,7 @@ Ad Spend Allocation: Data suggested reallocating budget to favor Facebook could 
 
 Temporal Insights: Conversion trends varied by time, suggesting specific months where ad spending could be optimized based on historical performance.
 
-💻 Technologies Used
+## 💻 Technologies Used
 
 Python: Used for all data manipulation, analysis, and modeling tasks.
 
